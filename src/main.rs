@@ -7,14 +7,15 @@ mod d02 {
 mod d03 {
     pub mod solution;
 }
+mod d04 {
+    pub mod solution;
+}
 mod util {
     pub mod file;
 }
 
-use d03::solution::first;
-use d03::solution::second;
+use d04::solution::{first, second};
 
 fn main() {
-    first();
-    second();
+    println!("{}-{}", first(), second());
 }

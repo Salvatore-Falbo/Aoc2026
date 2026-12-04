@@ -2,7 +2,7 @@ use std::collections::HashMap;
 
 use crate::util::file::read_lines;
 
-pub fn first() {
+pub fn first() -> i32 {
     let input = read_lines("./src/d01/input.txt");
     let mut count = HashMap::new();
 
@@ -15,10 +15,10 @@ pub fn first() {
     let mut count_vec: Vec<_> = count.iter().collect();
     count_vec.sort_by(|a, b| b.1.cmp(a.1));
 
-    println!("{}", count_vec[0].0 * count_vec[1].0 * count_vec[2].0);
+    (count_vec[0].0 * count_vec[1].0 * count_vec[2].0) as i32
 }
 
-pub fn second() {
+pub fn second() -> i32 {
     let input = read_lines("./src/d01/input.txt");
     let mut count = HashMap::new();
 
@@ -30,5 +30,5 @@ pub fn second() {
     let mut count_vec: Vec<_> = count.iter().collect();
     count_vec.sort_by(|a, b| a.1.cmp(b.1));
 
-    println!("{}", count_vec[0].0 * count_vec[1].0 * count_vec[2].0);
+    (count_vec[0].0 * count_vec[1].0 * count_vec[2].0) as i32
 }

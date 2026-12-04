@@ -2,7 +2,7 @@ use std::collections::HashMap;
 
 use crate::util::file::read;
 
-pub fn first() {
+pub fn first() -> i32 {
     let seq = ['r', 'o', 'y', 'g', 'b', 'v'];
     let program = read("./src/d02/input.txt");
     let mut now = 0;
@@ -23,10 +23,10 @@ pub fn first() {
         }
     }
 
-    println!("{}", steps)
+    steps as i32
 }
 
-pub fn second() {
+pub fn second() -> i32 {
     let seq = ['r', 'v', 'b', 'g', 'y', 'o'];
     let program = read("./src/d02/input.txt");
     let mut steps = 0;
@@ -47,5 +47,5 @@ pub fn second() {
         }
     }
 
-    println!("{}", steps);
+    steps
 }
